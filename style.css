@@ -1,0 +1,60 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: bisque;
+}
+h1{
+    text-align: center;
+}
+.main{
+    font-size: 24px;
+}
+.para{
+    font-size: 17px;
+    color: brown;
+    text-align: center;
+    margin: 5px;
+}
+.question{
+    font-size: 20px;
+    color: black;
+   
+}
+img{
+    
+    margin-left: 73px;
+
+}
+.intro{
+    border-collapse:collapse;
+    text-align: center;
+    border: 4px solid black;
+    margin: auto;
+}
+.firstrow{
+    padding: 10px;
+}
+.data{
+    padding: 10px;
+}
+.heading{
+    font-size: 24px;
+}
+.form{
+   margin: auto;
+}
+
+.btn{
+    justify-content: center;
+    color:brown;
+    text-align: center;
+    border-radius: 6px;
+    
+}
+.btn:hover{
+    background-color:black
+}
+.heading1{
+    padding: 5px;
+    margin: 6px;
+}
